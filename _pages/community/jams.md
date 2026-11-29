@@ -24,6 +24,31 @@ Suggestions: Nov. 29th – Dec. 1st
 Voting: 3rd – 5th  
 Jam: 6th – 12th
 
+## March 2027
+Suggestions: 7th – 9th  
+Voting: 11th – 13th  
+Jam: 14th – 20th
+
+## June 2027 – *The Ink & Panel Jam*
+Cue the onomatopoeia and get ready to leap off the page! This is the jam where you build a playable comic book. All entries must fully embrace the visual storytelling, layout, and aesthetic of sequential art. Think, dynamic panels, speech bubbles, halftone dots, and bold action lines. Get ready to turn the page!
+
+No suggestions.  
+Theme voting will be done via Discord.  
+Have fun!  
+
+Voting: 10th – 12th  
+Jam: 13th – 19th
+
+## September 2027
+Suggestions: 5th – 7th  
+Voting: 9th – 11th  
+Jam: 12th – 18th
+
+## December 2027
+Suggestions: Nov. 28th – Nov. 30th  
+Voting: 2nd – 4th  
+Jam: 5th – 11th
+
 # Rules
 We encourage camaraderie, teamwork, and good sportsmanship with a side of well-intentioned buffoonery. Nonetheless, there are some rules to be followed:
 
