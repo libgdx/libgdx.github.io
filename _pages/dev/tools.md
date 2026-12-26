@@ -117,6 +117,13 @@ feature_row5:
     btn_label: "Documentation & Download"
     btn_class: "btn--primary"
     tags: ["Free"]
+  - image_path: /assets/images/dev/tools/gif_to_spritesheet.png
+    title: "GIF to Spritesheet"
+    excerpt: 'A browser tool for turning animated GIFs into sprite sheets'
+    url: "https://spritesheet.dev/gif-to-spritesheet"
+    btn_label: "Documentation & Download"
+    btn_class: "btn--primary"
+    tags: ["Free"]
     
 sidebar:
   nav: "dev"
